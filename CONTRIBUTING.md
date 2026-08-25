@@ -9,7 +9,7 @@ sentence on what it does.
 
 1. Copy `recipes/_template/` to `recipes/<your-org-or-project>/`.
 2. Put your `recipe.yaml` there, plus any `scripts/`/`overlays/` it needs
-   (same layout as [debos-custom-os](https://github.com/YOUR_ORG/debos-custom-os)).
+   (same layout as [debos-custom-os](https://github.com/awesome-debian/debos-custom-os)).
 3. Add a one-paragraph `README.md` in your folder: what the image is for,
    which architectures/suites you build, anything a fork needs to change
    (secrets, package lists).

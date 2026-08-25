@@ -5,7 +5,7 @@ Actions, plus a directory of real-world [debos](https://github.com/go-debos/debo
 recipes any org or individual can copy and build.
 
 Want to build your own custom Debian image right now? Start with
-[**debos-custom-os**](https://github.com/YOUR_ORG/debos-custom-os) — fork
+[**debos-custom-os**](https://github.com/awesome-debian/debos-custom-os) — fork
 it, edit `recipe.yaml`, push. No infra to set up.
 
 ## Core tooling
@@ -21,10 +21,14 @@ it, edit `recipe.yaml`, push. No infra to set up.
 
 ## Starter templates
 
-- [debos-custom-os](https://github.com/YOUR_ORG/debos-custom-os) — GitHub
+- [debos-custom-os](https://github.com/awesome-debian/debos-custom-os) — GitHub
   Actions template: fork it, edit the recipe, get a built image as a
-  workflow artifact. Pulls debos straight from upstream
-  (`ghcr.io/go-debos/debos`).
+  workflow artifact.
+- [debos-build-action](https://github.com/awesome-debian/debos-build-action) —
+  the composite Action `debos-custom-os` (and your own repo, if you don't
+  want to fork the template) calls to actually run the build. Pulls debos
+  straight from upstream (`ghcr.io/go-debos/debos`), single source of truth
+  for the build logic.
 
 ## Package sources (beyond Debian stable)
 
